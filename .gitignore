@@ -1,0 +1,24 @@
+# built binaries
+bin/
+dist/
+
+# logs
+*.log
+
+# throwaway folder used by `make run`
+testdata/
+
+# Go test and coverage output
+*.test
+*.out
+coverage.html
+
+# editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+*.log
+bin/
